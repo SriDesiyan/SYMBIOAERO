@@ -10,23 +10,13 @@
       "root": "viewer",
       "framework": "vite",
       "installCommand": "pnpm install --frozen-lockfile",
-      "buildCommand": "pnpm run build",
-      "outputDirectory": "dist/client"
+      "buildCommand": "pnpm run build:vercel",
+      "outputDirectory": "dist"
     }
   },
   "rewrites": [
-    {
-      "source": "/api/(.*)",
-      "destination": {
-        "service": "app"
-      }
-    },
-    {
-      "source": "/(.*)",
-      "destination": {
-        "service": "viewer"
-      }
-    }
+    { "source": "/api/(.*)", "destination": { "service": "app" } },
+    { "source": "/(.*)", "destination": { "service": "viewer" } }
   ],
   "cleanUrls": true,
   "trailingSlash": false
