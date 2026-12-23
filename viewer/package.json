@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node build.mjs",
+    "build": "node build.mjs && node flatten-vercel-output.mjs",
     "build:vercel": "node build.mjs && node flatten-vercel-output.mjs",
     "build:firebase": "node build.mjs --firebase",
     "deploy:firebase": "node firebase/deploy.mjs",
