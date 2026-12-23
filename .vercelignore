@@ -16,3 +16,9 @@ analysis
 *.npz
 *.bin
 *.tif
+# Keep compact public demo assets used by the viewer build.
+!viewer/assets/latest/flight-preview.mp4
+!viewer/assets/latest/errors.bin
+!viewer/assets/latest/surface_model.tif
+!viewer/assets/latest/trajectory.csv
+!viewer/assets/surface_model.tif
