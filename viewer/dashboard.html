@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reconstruction Studio · SYMBIOAERO</title>
+<meta name="author" content="SRI DESIYAN V">
+<meta name="description" content="SYMBIOAERO — Single-Pass Aerial Intelligence &amp; 3D Reconstruction">
+<meta name="theme-color" content="#030712">
+<link rel="icon" href="/aerial.svg">
+<link rel="stylesheet" href="/dashboard.css">
+<link rel="stylesheet" href="/shell.css">
+<script type="module" src="/dashboard.js"></script>
+</head>
+<body>
+<header id="topbar"></header>
+<main class="workspace">
+<div id="notice" role="alert" hidden></div>
+<section id="new" hidden>
+<div class="hero"><canvas aria-hidden="true" id="terrain" width="1480" height="410"></canvas>
+<div><div class="overline"><i></i> Single-Pass Aerial Intelligence</div>
+<h1>Reconstruction <span>Studio</span></h1>
+<p>Start with a drone video of overlapping views.</p></div>
+</div>
+<form id="setup" class="columns">
+<div class="panel input">
+<h2 data-icon="layers">Source files</h2>
+<label class="drop" id="zone">
+<input type="file" name="video" accept=".mp4,.mov" required aria-label="Drone video">
+<span class="upload" data-icon="upload"></span>
+<strong id="filename">Drop your drone video here</strong>
+<span id="filesize">MP4 or MOV &nbsp;·&nbsp; Up to 1 GiB &nbsp;·&nbsp; 1080p / 4K</span>
+<span class="choose" id="browse" data-icon="folder">Browse files</span>
+</label>
+<div class="telemetry">
+<span class="tile" data-icon="route"></span>
+<div><strong id="logname">Flight telemetry <small>Optional</small></strong><p>DJI SRT, CSV, GPX or JSON · 10 MiB max</p></div>
+<label class="choose"><input type="file" name="telemetry" accept=".srt,.gpx,.csv,.json" aria-label="Flight telemetry"><span data-icon="plus">Add file</span></label>
+<button type="button" id="remove" hidden>Remove</button>
+</div>
+<p id="geonote">Without telemetry, the model uses local coordinates.</p>
+</div>
+<div class="panel settings">
+<h2 data-icon="sliders">Processing settings</h2>
+<label>Reconstruction engine<select name="engine"><option value="auto">Detecting hardware…</option></select></label>
+<p id="device"></p>
+<div class="pair">
+<label>Keyframes<select name="max_frames"><option>12</option><option selected>24</option><option>48</option><option>96</option></select></label>
+<label>Detail<select name="size"><option value="252">Compact</option><option value="350" selected>Balanced</option><option value="420">High</option></select></label>
+</div>
+<details><summary>Camera calibration <small>Optional</small></summary><input type="file" name="calibration" accept=".json" aria-label="Camera calibration"><p>Pinhole intrinsics, image dimensions and optional distortion in JSON.</p></details>
+<button class="primary" id="start" data-icon="arrow" disabled>Start reconstruction</button>
+<p class="secure" data-icon="lock">Files stay on this device</p>
+</div>
+</form>
+</section>
+<section id="history" hidden>
+<div class="overline" id="library-label" hidden><i></i> Local workspace</div>
+<div class="row">
+<h2 data-icon="history" id="history-heading">Recent projects</h2>
+<a class="link" href="/history" id="all" data-icon="arrow">View history</a>
+<a class="choose" id="another" href="/studio" data-icon="plus" hidden>New Reconstruction</a>
+</div>
+<div id="projects" aria-labelledby="history-heading"></div>
+</section>
+<section id="job" hidden>
+<div class="overline"><i></i> Reconstruction Studio</div>
+<div class="row"><h1 id="name">Opening project</h1><a class="link" href="/history" data-icon="history">Project History</a></div>
+<div id="progress" class="panel">
+<div class="row"><h2 id="stage">Opening project</h2><time id="elapsed" aria-label="Elapsed time"></time></div>
+<progress aria-label="Reconstruction progress" max="8"></progress><p id="detail" role="status"></p>
+<ol id="steps"></ol>
+<div class="job-actions">
+<button id="cancel" hidden>Cancel reconstruction</button>
+<button id="retry" hidden>Retry</button>
+<a class="choose" id="restart" href="/studio" data-icon="plus" hidden>New Reconstruction</a>
+<a class="choose" id="reconnect" href="" hidden>Reload project</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="workspace"><span>SYMBIOAERO | Developed by SRI DESIYAN V</span><button data-credits>Credits / Licenses</button></footer>
+</body></html>

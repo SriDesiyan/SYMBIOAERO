@@ -1,0 +1,8 @@
+{
+  "name": "symbioaero",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "npm --prefix viewer run build", "test": "npm --prefix viewer test", "dev": "npm --prefix viewer run dev" },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SYMBIOAERO | Developed by SRI DESIYAN V</title><meta name="description" content="Single-Pass Aerial Intelligence &amp; 3D Reconstruction"><link rel="icon" href="/aerial.svg"><link rel="stylesheet" href="/shell.css"><link rel="stylesheet" href="/immersive.css"><script type="importmap">{"imports":{"three":"/vendor/three.module.js","three/addons/":"/vendor/addons/"}}</script><body>
+<header id="topbar"></header><main><canvas id="scene"></canvas><output hidden id="measure-label"></output></main>
+<div id="loading"><img width="64" src="/aerial.svg" alt="">SYMBIOAERO<p id="status">Opening scene…</p><progress></progress><a href="/history">Project History</a></div>
+<div id="ui" hidden>
+<button id="project"></button>
+<details id="intro" open><summary>Single-Pass Aerial Intelligence</summary>
+<h1>One Drone Flight.<br><span>An Entire 3D World.</span></h1>
+<p>Transform aerial footage into interactive 3D environments. Reconstruct surfaces, explore flight trajectories and inspect spatial geometry from a single drone video.</p>
+<div id="metrics"></div>
+<button id="fly">Fly the Drone Path</button><button id="free">Explore Freely</button><a href="/studio">+ Reconstruct Your Own Video</a></details>
+<details id="tools" open><summary>Visualization Layers</summary><div id="layers"></div><label>Point size<input type="range" min="1" max="12" value="4" id="size"></label><h3>Inspection Tools</h3><section id="buttons"></section></details>
+<aside><video hidden muted playsinline></video><img hidden alt="Source frame"><section><button id="small"></button><time></time><button id="expand"></button></section></aside>
+<div id="deck"><div id="strip"></div><section id="player"><button id="prev"></button><button id="play"></button><button id="next"></button><span id="now"></span><input type="range" step="any" min="0" value="0" id="seek" aria-label="Time"><span id="duration"></span><span id="count"></span><select id="speed" aria-label="Speed"></select><select id="mode" aria-label="Camera"><option value="free">Free Explore</option><option value="chase">Chase</option><option value="drone">Drone's Eye</option><option value="orbit">Orbit</option><option value="top">Top View</option></select><button id="compare" title="Split view" aria-pressed="false">Compare 1</button><button id="compare2" title="Blend source with 3D" aria-pressed="false">Compare 2</button></section></div>
+<label id="blend-wrap" hidden>3D<input type="range" min="0" max="100" value="50" id="blend" aria-label="Source opacity">Original <output id="percent">50%</output></label>
+<footer>SYMBIOAERO | Developed by SRI DESIYAN V · <button data-credits>Credits / Licenses</button></footer></div><script type="module" src="/immersive.js"></script></body></html>

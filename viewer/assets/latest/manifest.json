@@ -1,0 +1,50 @@
+{
+  "coverage.json": {
+    "bytes": 32286,
+    "sha256": "ca8b91b69f14b7968c4cfef45b2f56449b19db770eb7b5af160df9efd853a662"
+  },
+  "evaluation.json": {
+    "bytes": 2542,
+    "sha256": "a2ea916e00013f46db84c6b7d94f85b7e85a7007fb8d41c5bffe52b0759ce8fd"
+  },
+  "fill_mesh.glb": {
+    "bytes": 838480,
+    "sha256": "966d2e46736622d14ca9aba0be6b73ba662249a083df3099f85a12056835568c"
+  },
+  "flight-preview.mp4": {
+    "bytes": 23436625,
+    "sha256": "5effa36af3d48364995605a802f4090a201f34d0ef51bde84547272e097c4923"
+  },
+  "pointcloud.ply": {
+    "bytes": 6000180,
+    "sha256": "fadfe90a6e7fa90ebc07391866b3769e63d43c857c8d82678aeb84fc3cbaa457"
+  },
+  "poster.jpg": {
+    "bytes": 236321,
+    "sha256": "6fbcce321f0079016902b7e8a3ae6e98f26815d425f591754d815a7ceed5bd7e"
+  },
+  "reconstruction_mesh.fbx": {
+    "bytes": 14706608,
+    "sha256": "fd8e649ce05df008c4ebb1622a5896d751793da4cc7d3101cb98c251c8b196d7"
+  },
+  "reconstruction_mesh.glb": {
+    "bytes": 16641052,
+    "sha256": "fc051209305198ad3cf206d6dd5ea494655425d942ab07f1e0444225464741a6"
+  },
+  "reconstruction_utm.las": {
+    "bytes": 10400536,
+    "sha256": "61a288f2889c63af7bce8ba60a313ae16fc6806a687a654a0b44ae84a1926606"
+  },
+  "scene.json": {
+    "bytes": 15164,
+    "sha256": "5f8b2390abc6b3e083adb57de0d8b8dc1ddb2bb4e42a58d73ffe6ede8e07148f"
+  },
+  "surface_model.tif": {
+    "bytes": 312783,
+    "sha256": "239fbb5bcbad15fab12dd6a418bd50cb957374be598bdcef76fa2b6d447cbeba"
+  },
+  "trajectory.csv": {
+    "bytes": 46301,
+    "sha256": "c72b46fa04b480d6992add40edcc470014dd21023b26041784904cf9b7025c56"
+  }
+}

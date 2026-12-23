@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "buildCommand": "npm --prefix viewer run build",
+  "outputDirectory": "viewer/dist/client",
+  "installCommand": "pnpm --dir viewer install --frozen-lockfile",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [{ "source": "/studio", "destination": "/index.html" }, { "source": "/history", "destination": "/index.html" }, { "source": "/explore", "destination": "/index.html" }]
+}
