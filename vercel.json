@@ -1,9 +1,33 @@
 {
-  "version": 2,
-  "buildCommand": "npm --prefix viewer run build",
-  "outputDirectory": "viewer/dist/client",
-  "installCommand": "pnpm --dir viewer install --frozen-lockfile",
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "app": {
+      "root": ".",
+      "runtime": "python",
+      "entrypoint": "public_server:app"
+    },
+    "viewer": {
+      "root": "viewer",
+      "framework": "vite",
+      "installCommand": "pnpm install --frozen-lockfile",
+      "buildCommand": "pnpm run build",
+      "outputDirectory": "dist/client"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": {
+        "service": "app"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "viewer"
+      }
+    }
+  ],
   "cleanUrls": true,
-  "trailingSlash": false,
-  "rewrites": [{ "source": "/studio", "destination": "/index.html" }, { "source": "/history", "destination": "/index.html" }, { "source": "/explore", "destination": "/index.html" }]
+  "trailingSlash": false
 }
